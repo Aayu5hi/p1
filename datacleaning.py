@@ -159,9 +159,7 @@ plt.title('Instagram Followers of Artists')
 
 plt.xscale('log')
 plt.show()
-
-what tf is happening in this code snippet
-and instead of scatterplot, how do i make a bar graph 
+#scatterplot
 
 bins = [0, 1000, 10000, 100000, 1000000, float('inf')]
 labels = ['0-1K', '1K-10K', '10K-100K', '100K-1M', '1M+']
@@ -185,6 +183,4 @@ plt.title('Instagram Followers of Artists')
 plt.xscale('log')
 plt.show()
 
-what tf is happening in this code snippet
-and instead of scatterplot, how do i make a bar graph 
 '''
