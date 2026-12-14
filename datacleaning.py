@@ -170,7 +170,9 @@ df['Follower Range'] = pd.cut(
     labels=labels
 )
 
-
+b
+l
+l
 
 data = df[['Artist Name', 'IG Followers']].dropna()
 
