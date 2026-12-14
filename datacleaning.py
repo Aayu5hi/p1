@@ -182,6 +182,4 @@ plt.title('Instagram Followers of Artists')
 
 plt.xscale('log')
 plt.show()
-
-
 '''
